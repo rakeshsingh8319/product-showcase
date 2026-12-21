@@ -176,9 +176,9 @@
     }
   },
   "reactRouterConfig": {
-    "appDirectory": "D:/new trial/product-showcase/app",
+    "appDirectory": "C:/Users/asus/Desktop/product-showcase/product-showcase/app",
     "basename": "/",
-    "buildDirectory": "D:/new trial/product-showcase/build",
+    "buildDirectory": "C:/Users/asus/Desktop/product-showcase/product-showcase/build",
     "future": {
       "unstable_optimizeDeps": false,
       "v8_passThroughRequests": false,
